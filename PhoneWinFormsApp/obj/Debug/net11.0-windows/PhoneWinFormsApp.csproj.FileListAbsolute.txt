@@ -1,0 +1,16 @@
+C:\Users\Даша\Desktop\л7\PhoneWinFormsApp\bin\Debug\net11.0-windows\PhoneWinFormsApp.exe
+C:\Users\Даша\Desktop\л7\PhoneWinFormsApp\bin\Debug\net11.0-windows\PhoneWinFormsApp.deps.json
+C:\Users\Даша\Desktop\л7\PhoneWinFormsApp\bin\Debug\net11.0-windows\PhoneWinFormsApp.runtimeconfig.json
+C:\Users\Даша\Desktop\л7\PhoneWinFormsApp\bin\Debug\net11.0-windows\PhoneWinFormsApp.runtimeconfig.dev.json
+C:\Users\Даша\Desktop\л7\PhoneWinFormsApp\bin\Debug\net11.0-windows\PhoneWinFormsApp.dll
+C:\Users\Даша\Desktop\л7\PhoneWinFormsApp\bin\Debug\net11.0-windows\PhoneWinFormsApp.pdb
+C:\Users\Даша\Desktop\л7\PhoneWinFormsApp\obj\Debug\net11.0-windows\PhoneWinFormsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Даша\Desktop\л7\PhoneWinFormsApp\obj\Debug\net11.0-windows\PhoneWinFormsApp.AssemblyInfoInputs.cache
+C:\Users\Даша\Desktop\л7\PhoneWinFormsApp\obj\Debug\net11.0-windows\PhoneWinFormsApp.AssemblyInfo.cs
+C:\Users\Даша\Desktop\л7\PhoneWinFormsApp\obj\Debug\net11.0-windows\PhoneWinFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\Даша\Desktop\л7\PhoneWinFormsApp\obj\Debug\net11.0-windows\PhoneWinFormsApp.dll
+C:\Users\Даша\Desktop\л7\PhoneWinFormsApp\obj\Debug\net11.0-windows\refint\PhoneWinFormsApp.dll
+C:\Users\Даша\Desktop\л7\PhoneWinFormsApp\obj\Debug\net11.0-windows\PhoneWinFormsApp.pdb
+C:\Users\Даша\Desktop\л7\PhoneWinFormsApp\obj\Debug\net11.0-windows\PhoneWinFormsApp.genruntimeconfig.cache
+C:\Users\Даша\Desktop\л7\PhoneWinFormsApp\obj\Debug\net11.0-windows\ref\PhoneWinFormsApp.dll
+C:\Users\Даша\Desktop\л7\PhoneWinFormsApp\obj\Debug\net11.0-windows\PhoneWin.4ACF4279.Up2Date
